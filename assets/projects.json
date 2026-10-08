@@ -46,5 +46,13 @@
     "category": "15-112 Term Project",
     "date": "Interactive Game",
     "role": "Python \u00b7 CMU Graphics \u00b7 Game Development"
+  },
+  {
+    "name": "Personal Finance Tracker",
+    "details": "Spendwise is a personal finance dashboard that helps users understand the habits behind their spending. Explore transactions, record cash purchases, and spot patterns through category breakdowns and spending insights. Built as a class project with fictional data and Plaid Sandbox bank connections.",
+    "url": "https://irishaoru.github.io/personal-finance-tracker/#home",
+    "category": "Web Application",
+    "date": "CMU Class Project",
+    "role": "HTML · CSS · JavaScript · Plaid Sandbox"
   }
 ]

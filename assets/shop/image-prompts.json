@@ -52,6 +52,10 @@
     {
       "asset": "mochi-bites.jpg",
       "prompt": "Use case: product-mockup. Asset type: square overhead ice cream topping tray image for a polished pastel game portfolio. Subject: small soft pastel pink, white and green mochi cubes dusted with starch. Strict straight down aerial view, food fills a square shallow brushed pale stainless steel bin with softly rounded corners, rim at image edges, no background outside tray. Macro food photography with slightly soft game-render polish, very detailed realistic textures, gentle warm diffuse lighting, natural tiny shadows, appetizing. Square composition. No labels, text, logos, watermark, utensils, hands, jars. All individual pieces recognizable. Return the local saved image file path."
+    },
+    {
+      "asset": "cookies-and-cream.jpg",
+      "prompt": "Use case: product-mockup. Asset type: square overhead ice cream tray photograph for a pastel ice cream shop portfolio. Subject: cookies and cream ice cream, creamy ivory white ice cream with abundant near-black chocolate sandwich cookie crumbs and small chunks mixed throughout, soft scooped waves and ridges. Strict straight-down aerial view, ice cream fills entire frame edge to edge, no surrounding background, no visible tray rim because the website supplies the metal rim. Realistic macro food photography with softly polished game-like look, gentle warm diffuse light, detailed appetizing texture. Square composition. No text, logos, watermarks, utensils, cones, hands. Save the generated image locally and return the saved file path."
     }
   ],
   "flavors": [
