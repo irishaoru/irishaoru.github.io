@@ -82,6 +82,10 @@
     {
       "asset": "mango-ice-cream.jpg",
       "prompt": "Use case: product-mockup. Asset type: overhead square ice cream tub image for a polished pastel shop game. Subject: golden yellow mango ice cream, freshly scooped and softly folded swirls with rich real texture, fills a square shallow pale brushed stainless steel bin whose softly rounded rim sits at image edges. Strict straight down aerial view. Detailed smooth high resolution food photography, softened tasteful game illustration polish, soft warm diffuse lighting, subtle shadows. Match an overhead topping bar. No labels, text, logos, watermark, hands, utensils, cones or background outside bin. Return local saved image path."
+    },
+    {
+      "asset": "biscoff.jpg",
+      "prompt": "Use case: product-mockup. Asset type: square overhead ice cream tub image for a polished pastel ice cream shop portfolio. Subject: Biscoff cookie butter ice cream, warm caramel beige with cinnamon biscuit crumbs and ribbons of golden brown cookie butter, freshly scooped and softly folded swirls with rich real texture, fills a square shallow pale brushed stainless steel bin whose softly rounded rim sits at image edges. Strict straight down aerial view. Detailed smooth high resolution food photography, softened tasteful game illustration polish, soft warm diffuse lighting, subtle shadows. No labels, text, logos, watermark, hands, utensils, cones or background outside bin."
     }
   ],
   "avatar": {

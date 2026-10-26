@@ -53,6 +53,14 @@
     "url": "https://irishaoru.github.io/personal-finance-tracker/#home",
     "category": "Web Application",
     "date": "CMU Class Project",
-    "role": "HTML · CSS · JavaScript · Plaid Sandbox"
+    "role": "HTML \u00b7 CSS \u00b7 JavaScript \u00b7 Plaid Sandbox"
+  },
+  {
+    "name": "Movie Recommendation App",
+    "details": "A command-line movie discovery app built with a vector database. Search 500 CMU movie plots in natural language, see short AI-selected plot summaries and YouTube trailer candidates, and save recommendations to a persistent watchlist. Users can also add movies and search them immediately. Built with Python, ChromaDB, Nomic embeddings, and local Qwen through Ollama.",
+    "url": "https://github.com/irishaoru/vector-database-project",
+    "category": "Vector Database Application",
+    "date": "CMU Class Project",
+    "role": "Python \u00b7 ChromaDB \u00b7 Nomic \u00b7 Ollama \u00b7 YouTube API"
   }
 ]
