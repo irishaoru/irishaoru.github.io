@@ -117,3 +117,5 @@ body:has(#welcome:not([hidden])) main{flex:1;min-height:0}
 .build-link{display:inline-block;flex:none;padding:10px 24px;border:1px solid #b97377;border-radius:50px;color:var(--red);font-size:13px;text-decoration:none;background:#fff7ec}
 .build-link:hover{background:#f9e0dc}
 @media(max-height:560px){.build-link{padding:7px 18px;font-size:12px}}
+
+.project-screenshot { display: block; width: min(100%, 240px); height: auto; margin: 1rem auto; border-radius: 16px; border: 1px solid currentColor; }

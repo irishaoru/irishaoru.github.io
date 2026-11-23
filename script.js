@@ -1,8 +1,8 @@
 const $ = selector => document.querySelector(selector);
 const e = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const flavors=['Vanilla','Chocolate','Coffee','Pistachio','Strawberry Cheesecake','Mango','Cookies and Cream','Biscoff Ice Cream'];
-const flavorAssets=['vanilla','chocolate','coffee','pistachio','strawberry-cheesecake','mango-ice-cream','cookies-and-cream','biscoff'];
-const colors=['#f4e6c8','#94613f','#b49473','#c5d995','#f2b8b6','#f3ce76','#eee7dd','#c79159'];
+const flavors=['Vanilla','Chocolate','Coffee','Pistachio','Strawberry Cheesecake','Mango','Cookies and Cream','Biscoff Ice Cream','Cookie Dough'];
+const flavorAssets=['vanilla','chocolate','coffee','pistachio','strawberry-cheesecake','mango-ice-cream','cookies-and-cream','biscoff','cookie-dough'];
+const colors=['#f4e6c8','#94613f','#b49473','#c5d995','#f2b8b6','#f3ce76','#eee7dd','#c79159','#e6bd81'];
 const toppings=[
  ['Rainbow sprinkles','Traveling','Hobby','rainbow-sprinkles'],
  ['Oreo crumbs','Python','Skill','oreo-crumbs'],
@@ -33,7 +33,7 @@ function render(index){
  for(const [id,offset] of [['previous',-1],['next',1]]){const name=sections[(current+offset+3)%3].name;$('#'+id).setAttribute('aria-label','Go to '+name.toLowerCase());$('#'+id+' small').textContent=name;}
 }
 function show(html,trigger,nutrition=false){lastTrigger=trigger;$('#content').className=nutrition?'nutrition':'label';$('#content').innerHTML=html;$('dialog').showModal();$('#close').focus()}
-$('#items').addEventListener('click',event=>{const button=event.target.closest('[data-item]');if(!button)return;const item=sections[current].items[Number(button.dataset.item)];if(current===0){show(`<p class="facts">Project Facts</p><div class="serving">Flavor: ${e(item.flavor)} · Serving size: 100 g</div><h2 id="dialog-title">${e(item.name)}</h2><div class="fact-row"><strong>Category</strong><span>${e(item.category)}</span></div><div class="fact-row"><strong>Made during / type</strong><span>${e(item.date)}</span></div><div class="fact-row"><strong>Role / ingredients</strong><span>${e(item.role)}</span></div><p>${e(item.details)}</p>${item.url?`<a href="${e(item.url)}" target="_blank" rel="noopener noreferrer">Explore this project ↗</a>`:''}`,button,true)}else{show(`<p class="eyebrow">${e(item.category)}</p><p class="note">${e(item.flavor)}</p><h2 id="dialog-title">${e(item.name)}</h2>${item.details?`<p>${e(item.details)}</p><p class="eyebrow">${e(item.date)}</p>`:''}`,button)}});
+$('#items').addEventListener('click',event=>{const button=event.target.closest('[data-item]');if(!button)return;const item=sections[current].items[Number(button.dataset.item)];if(current===0){show(`<p class="facts">Project Facts</p><div class="serving">Flavor: ${e(item.flavor)} · Serving size: 100 g</div><h2 id="dialog-title">${e(item.name)}</h2><div class="fact-row"><strong>Category</strong><span>${e(item.category)}</span></div><div class="fact-row"><strong>Made during / type</strong><span>${e(item.date)}</span></div><div class="fact-row"><strong>Role / ingredients</strong><span>${e(item.role)}</span></div><p>${e(item.details)}</p>${item.url?`<a href="${e(item.url)}" target="_blank" rel="noopener noreferrer">Explore this project ↗</a>`:''}${item.image?`<img class="project-screenshot" src="${e(item.image)}" alt="${e(item.imageAlt)}" width="480" loading="lazy">`: ''}`,button,true)}else{show(`<p class="eyebrow">${e(item.category)}</p><p class="note">${e(item.flavor)}</p><h2 id="dialog-title">${e(item.name)}</h2>${item.details?`<p>${e(item.details)}</p><p class="eyebrow">${e(item.date)}</p>`:''}`,button)}});
 $('#explore').addEventListener('click',()=>{stopGreeting();$('#welcome').hidden=true;$('#shop').hidden=false;render(0);$('#title').focus({preventScroll:true});window.scrollTo(0,0)});
 $('#home').addEventListener('click',()=>{$('#shop').hidden=true;$('#welcome').hidden=false;startGreeting();$('#explore').focus();window.scrollTo(0,0)});
 $('#previous').addEventListener('click',()=>render(current-1));$('#next').addEventListener('click',()=>render(current+1));

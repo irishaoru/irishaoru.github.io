@@ -62,5 +62,15 @@
     "category": "Vector Database Application",
     "date": "CMU Class Project",
     "role": "Python \u00b7 ChromaDB \u00b7 Nomic \u00b7 Ollama \u00b7 YouTube API"
+  },
+  {
+    "name": "Flashcard Study App",
+    "details": "An iPhone study app for creating and editing flashcard decks. Tap to reveal an answer, grade your recall, and retry only the cards you missed. Decks and paused study sessions are saved on the device.",
+    "url": "https://github.com/irishaoru/flashcard-study-app",
+    "category": "Mobile Application",
+    "date": "CMU 15-114 Class Project",
+    "role": "React Native \u00b7 Expo \u00b7 SQLite",
+    "image": "assets/flashcard-study-app.png",
+    "imageAlt": "Flashcard Study App running on an iPhone"
   }
 ]
