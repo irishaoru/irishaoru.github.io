@@ -1,8 +1,8 @@
 const $ = selector => document.querySelector(selector);
 const e = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const flavors=['Vanilla','Chocolate','Coffee','Pistachio','Strawberry Cheesecake','Mango','Cookies and Cream','Biscoff Ice Cream','Cookie Dough','Brownie Batter'];
-const flavorAssets=['vanilla','chocolate','coffee','pistachio','strawberry-cheesecake','mango-ice-cream','cookies-and-cream','biscoff','cookie-dough','brownie-pieces'];
-const colors=['#f4e6c8','#94613f','#b49473','#c5d995','#f2b8b6','#f3ce76','#eee7dd','#c79159','#e6bd81','#95634d'];
+const flavors=['Vanilla','Chocolate','Coffee','Pistachio','Strawberry Cheesecake','Mango','Cookies and Cream','Biscoff Ice Cream','Cookie Dough Ice Cream','Lavender Ice Cream'];
+const flavorAssets=['vanilla','chocolate','coffee','pistachio','strawberry-cheesecake','mango-ice-cream','cookies-and-cream','biscoff','cookie-dough-ice-cream','lavender-ice-cream'];
+const colors=['#f4e6c8','#94613f','#b49473','#c5d995','#f2b8b6','#f3ce76','#eee7dd','#c79159','#e6bd81','#c5afd8'];
 const toppings=[
  ['Rainbow sprinkles','Traveling','Hobby','rainbow-sprinkles'],
  ['Oreo crumbs','Python','Skill','oreo-crumbs'],
