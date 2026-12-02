@@ -1,8 +1,8 @@
 const $ = selector => document.querySelector(selector);
 const e = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const flavors=['Vanilla','Chocolate','Coffee','Pistachio','Strawberry Cheesecake','Mango','Cookies and Cream','Biscoff Ice Cream','Cookie Dough'];
-const flavorAssets=['vanilla','chocolate','coffee','pistachio','strawberry-cheesecake','mango-ice-cream','cookies-and-cream','biscoff','cookie-dough'];
-const colors=['#f4e6c8','#94613f','#b49473','#c5d995','#f2b8b6','#f3ce76','#eee7dd','#c79159','#e6bd81'];
+const flavors=['Vanilla','Chocolate','Coffee','Pistachio','Strawberry Cheesecake','Mango','Cookies and Cream','Biscoff Ice Cream','Cookie Dough','Brownie Batter'];
+const flavorAssets=['vanilla','chocolate','coffee','pistachio','strawberry-cheesecake','mango-ice-cream','cookies-and-cream','biscoff','cookie-dough','brownie-pieces'];
+const colors=['#f4e6c8','#94613f','#b49473','#c5d995','#f2b8b6','#f3ce76','#eee7dd','#c79159','#e6bd81','#95634d'];
 const toppings=[
  ['Rainbow sprinkles','Traveling','Hobby','rainbow-sprinkles'],
  ['Oreo crumbs','Python','Skill','oreo-crumbs'],
@@ -41,7 +41,7 @@ $('#previous').addEventListener('click',()=>render(current-1));$('#next').addEve
 $('#close').addEventListener('click',()=>$('dialog').close());$('dialog').addEventListener('close',()=>lastTrigger?.focus());
 $('dialog').addEventListener('click',event=>{if(event.target===$('dialog')){const r=$('dialog').getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)$('dialog').close()}});
 $('#about').addEventListener('click',event=>show('<img class="shopkeeper-photo" src="iris-hao-portrait.jpg" alt="Iris Hao by the water with the sunset behind her"><p class="eyebrow">MEET THE SHOPKEEPER</p><h2 id="dialog-title">Hi, I’m Iris.</h2><p>I’m a business student at Carnegie Mellon University interested in entrepreneurship, strategy, and innovation. I’m also looking to pursue an additional major in Human-Computer Interaction.</p><p>I love product design and development, using technology to create a better user experience, and client-facing consulting work that combines problem solving with communication.</p>',event.currentTarget));
-fetch('assets/projects.json').then(response=>{if(!response.ok)throw new Error('Could not load projects');return response.json()}).then(projects=>{sections[0].items=projects.map((p,i)=>({...p,flavor:flavors[i],color:colors[i]}));render(current)}).catch(()=>{$('#items').innerHTML='<p>Projects could not load. Please refresh the page.</p>'});
+fetch('assets/projects.json?v=scoop-12').then(response=>{if(!response.ok)throw new Error('Could not load projects');return response.json()}).then(projects=>{sections[0].items=projects.map((p,i)=>({...p,flavor:flavors[i],color:colors[i]}));render(current)}).catch(()=>{$('#items').innerHTML='<p>Projects could not load. Please refresh the page.</p>'});
 render(0);
 
 // The sign arrives first; the greeting follows without repeated screen-reader announcements.

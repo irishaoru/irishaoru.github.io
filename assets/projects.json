@@ -72,5 +72,13 @@
     "role": "React Native \u00b7 Expo \u00b7 SQLite",
     "image": "assets/flashcard-study-app.png",
     "imageAlt": "Flashcard Study App running on an iPhone"
+  },
+  {
+    "name": "FormReplay",
+    "details": "A mobile app for reviewing exercise form. Upload a lifting clip to get an annotated replay, estimated rep counts and joint angles, and timestamped coaching. MediaPipe tracks movement, and OpenAI helps choose measurements and interpret the results.",
+    "url": "https://github.com/irishaoru/swimming-analyzer",
+    "category": "Mobile Application \u00b7 Computer Vision",
+    "date": "CMU 15-114 Capstone \u00b7 Fall 2026",
+    "role": "React Native \u00b7 Expo \u00b7 FastAPI \u00b7 MediaPipe \u00b7 OpenAI"
   }
 ]
